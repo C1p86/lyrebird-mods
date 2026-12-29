@@ -12,14 +12,22 @@ for folder in sorted(p for p in (root / "mods").iterdir() if p.is_dir()):
     if not re.fullmatch(r"[a-z0-9-]+", folder.name):
         sys.exit(f"{folder.name}: solo lettere minuscole, numeri e trattini")
     mod = json.loads((folder / "mod.json").read_text("utf-8"))
-    for key in ("name", "summary", "author", "version", "api", "options"):
+    is_service = "service" in mod
+    for key in ("name", "summary", "author", "version", "api"):
         if key not in mod:
             sys.exit(f"{folder.name}: manca {key}")
-    for option in mod["options"]:
-        if option.get("type") not in ("slider", "toggle") or not {"id", "name", "default"} <= option.keys():
-            sys.exit(f"{folder.name}: opzione non valida: {option}")
+    if not is_service:
+        if "options" not in mod:
+            sys.exit(f"{folder.name}: manca options")
+        for option in mod["options"]:
+            if option.get("type") not in ("slider", "toggle") or not {"id", "name", "default"} <= option.keys():
+                sys.exit(f"{folder.name}: opzione non valida: {option}")
     script = (folder / "mod.js").read_bytes()
-    mods.append({"id": folder.name, **mod, "sha256": hashlib.sha256(script).hexdigest()})
+    entry = {"id": folder.name, **mod}
+    if not is_service:
+        entry.setdefault("options", [])
+    entry["sha256"] = hashlib.sha256(script).hexdigest()
+    mods.append(entry)
 
 text = json.dumps({"mods": mods}, ensure_ascii=False, indent=2) + "\n"
 index = root / "index.json"

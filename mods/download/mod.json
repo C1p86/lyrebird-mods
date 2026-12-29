@@ -1,0 +1,9 @@
+{
+  "name": "Download brani",
+  "summary": "Scarica brani da Apple Music nella libreria",
+  "author": "C1p86",
+  "version": "1.0.0",
+  "api": 1,
+  "icon": "arrow.down.circle",
+  "service": "download"
+}

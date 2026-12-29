@@ -1,6 +1,17 @@
 {
   "mods": [
     {
+      "id": "download",
+      "name": "Download brani",
+      "summary": "Scarica brani da Apple Music nella libreria",
+      "author": "C1p86",
+      "version": "1.0.0",
+      "api": 1,
+      "icon": "arrow.down.circle",
+      "service": "download",
+      "sha256": "13802b6ca5be6e4bb9efeea99a16e0208e14bec47cce343592827ace887d2ed4"
+    },
+    {
       "id": "word-shift",
       "name": "Anticipo delle parole",
       "summary": "Accende le parole un po' prima o un po' dopo il momento in cui vengono cantate.",
