@@ -1,0 +1,26 @@
+{
+  "mods": [
+    {
+      "id": "word-shift",
+      "name": "Anticipo delle parole",
+      "summary": "Accende le parole un po' prima o un po' dopo il momento in cui vengono cantate.",
+      "author": "C1p86",
+      "version": "1.0.0",
+      "api": 1,
+      "icon": "timer",
+      "options": [
+        {
+          "id": "shift",
+          "name": "Spostamento",
+          "type": "slider",
+          "min": -0.5,
+          "max": 0.5,
+          "step": 0.05,
+          "default": -0.1,
+          "unit": "s"
+        }
+      ],
+      "sha256": "518b2159ff1e827ee8425f6efad4da62055ed8bd62e426f3f7cfce5a44514571"
+    }
+  ]
+}
