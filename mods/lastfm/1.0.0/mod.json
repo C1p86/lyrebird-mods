@@ -1,0 +1,9 @@
+{
+  "name": "Statistiche Last.fm",
+  "summary": "I tuoi ascolti su Last.fm: classifiche, totali e ultimi brani",
+  "author": "C1p86",
+  "version": "1.0.0",
+  "api": 2,
+  "icon": "chart.bar.xaxis",
+  "service": "lastfm"
+}

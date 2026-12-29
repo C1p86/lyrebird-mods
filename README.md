@@ -13,7 +13,8 @@ Una cartella in `mods/`, con un nome in minuscolo (lettere, numeri e trattini) e
 | Campo | Contenuto |
 |---|---|
 | `name`, `summary`, `author`, `version` | Ciò che si legge nel catalogo |
-| `api` | Versione delle funzioni richieste: `1` |
+| `api` | Versione delle funzioni richieste: `1`, oppure `2` per le statistiche di ascolto |
+| `service` | Solo per le mod che accendono una funzione già nell'app: `download`, `lastfm` o `rocksky`. Lo script non viene eseguito |
 | `icon` | Nome di un simbolo di SF Symbols, facoltativo |
 | `options` | Regolazioni mostrate nell'app, anche nessuna (`[]`) |
 

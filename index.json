@@ -12,6 +12,28 @@
       "sha256": "13802b6ca5be6e4bb9efeea99a16e0208e14bec47cce343592827ace887d2ed4"
     },
     {
+      "id": "lastfm",
+      "name": "Statistiche Last.fm",
+      "summary": "I tuoi ascolti su Last.fm: classifiche, totali e ultimi brani",
+      "author": "C1p86",
+      "version": "1.0.0",
+      "api": 2,
+      "icon": "chart.bar.xaxis",
+      "service": "lastfm",
+      "sha256": "e13cac78d25729f1a2e5e7304a1e791ef17d227a9ef52344a5be86c82922791a"
+    },
+    {
+      "id": "rocksky",
+      "name": "Statistiche Rocksky",
+      "summary": "I tuoi ascolti su Rocksky: classifiche, generi, ore e andamento nel tempo",
+      "author": "C1p86",
+      "version": "1.0.0",
+      "api": 2,
+      "icon": "chart.line.uptrend.xyaxis",
+      "service": "rocksky",
+      "sha256": "39dc6a1c661fb38ca2f03738a078599e62ce8f3a97ee33041f0086128457872c"
+    },
+    {
       "id": "word-shift",
       "name": "Anticipo delle parole",
       "summary": "Accende le parole un po' prima o un po' dopo il momento in cui vengono cantate.",

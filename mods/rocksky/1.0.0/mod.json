@@ -1,0 +1,9 @@
+{
+  "name": "Statistiche Rocksky",
+  "summary": "I tuoi ascolti su Rocksky: classifiche, generi, ore e andamento nel tempo",
+  "author": "C1p86",
+  "version": "1.0.0",
+  "api": 2,
+  "icon": "chart.line.uptrend.xyaxis",
+  "service": "rocksky"
+}
